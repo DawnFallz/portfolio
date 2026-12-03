@@ -122,7 +122,7 @@ export default function RootLayout({
         ${montenegrinGothicOne.variable} 
         ${geistPixel.variable} 
         ${robotoSlab.variable} 
-        ${lora.variable} 
+        ${lora.variable}
         h-full antialiased 
         motion-safe:scroll-smooth
         scroll-pt-10 sidebar-scroll
