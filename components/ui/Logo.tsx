@@ -8,7 +8,7 @@ export default function Logo({
   return (
     <div 
       className={cn(
-        "m-3 font-lora font-bold",
+        "m-3 font-lora font-black",
         className ?? "",
       )}
     >
