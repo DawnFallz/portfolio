@@ -146,7 +146,7 @@ export default function LearningJourney() {
   return (
     <div
       ref={sectionRef}
-      className="w-full p-6 pt-50 pb-50 animate-shake"
+      className="w-full p-6 pt-50 pb-50 text-white animate-shake"
       id="learning-journey"
     >
       <div className="absolute inset-0 pointer-events-none">

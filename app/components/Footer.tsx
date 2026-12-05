@@ -16,7 +16,7 @@ export default function Footer() {
         </video>
       </div>
 
-      <div className="flex flex-col">
+      <div className="flex flex-col text-white">
         <Logo className="text-[70px] md:text-[80px] z-10" />
 
         <div className="flex flex-row justify-center gap-10 m-4 z-10">
@@ -29,7 +29,7 @@ export default function Footer() {
           </a>
 
           <a
-            href="https://discord.com/users/1313878325613166662"
+            href="https://discord.gg/TyTrazgJVu"
             target="_blank"
             rel="noreferrer"
           >

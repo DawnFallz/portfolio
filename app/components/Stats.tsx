@@ -63,7 +63,7 @@ export default function Stats() {
               className="border border-gradient p-4 space-y-2 md:space-y-4 text-center rounded-xl shadow-2xl shadow-shadow"
               data-aos="fade-up"
             >
-              <div className="bg-zinc-800 rounded-t-xl">
+              <div className="bg-secondary rounded-t-xl">
                 <h3 className="text-2xl font-bold text-gradient">
                   <CountUp
                     from={0}

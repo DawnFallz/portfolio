@@ -6,9 +6,7 @@ import SplashCursor from '@/components/ui/SplashCursor';
 export default function SplashCursorWrapper() {
   const isLargeScreen = useIsLargeScreen();
 
-  if (!isLargeScreen) {
-    return null;
-  }
+  if (!isLargeScreen) return null;
 
   return (
     <SplashCursor

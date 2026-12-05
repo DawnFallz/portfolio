@@ -6,6 +6,8 @@ import {
   Lora,
 } from 'next/font/google';
 
+import { ThemeProvider } from 'next-themes';
+
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
@@ -118,6 +120,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`
         ${montenegrinGothicOne.variable} 
         ${geistPixel.variable} 
@@ -125,7 +128,7 @@ export default function RootLayout({
         ${lora.variable}
         h-full antialiased 
         motion-safe:scroll-smooth
-        scroll-pt-10 sidebar-scroll
+        scroll-pt-20 sidebar-scroll
       `}
     >
       <body
@@ -136,8 +139,13 @@ export default function RootLayout({
         "
       >
         <DevTools />
-
-        <AosProvider>{children}</AosProvider>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          enableSystem
+        >
+          <AosProvider>{children}</AosProvider>
+        </ThemeProvider>
 
         <Analytics />
         <SpeedInsights />
