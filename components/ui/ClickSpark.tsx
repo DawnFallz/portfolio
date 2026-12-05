@@ -188,7 +188,7 @@ const ClickSpark: React.FC<ClickSparkProps> = ({
 
       <canvas
         ref={canvasRef}
-        className={`pointer-events-none fixed inset-0 z-[9999] h-dvh w-full ${className}`}
+        className={`pointer-events-none fixed inset-0 z-100 h-dvh w-full ${className}`}
       />
     </>
   );

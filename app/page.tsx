@@ -1,17 +1,4 @@
 import {
-  AcademicCapIcon,
-  ChartBarIcon,
-  CodeBracketIcon,
-  EnvelopeIcon,
-  HomeIcon,
-  MapIcon,
-  SparklesIcon,
-  Squares2X2Icon,
-  UserIcon,
-  WrenchScrewdriverIcon,
-} from '@heroicons/react/24/outline';
-
-import {
   SiGithub,
   SiNeon,
   SiNetlify,
@@ -24,15 +11,14 @@ import {
   SiVercel,
 } from 'react-icons/si';
 
-import Sidebar from '@/components/ui/Sidebar';
-import ListItem, { type ListItems } from '@/components/primitives/ListItem';
+import { type LogoItem } from '@/components/ui/LogoLoop';
 
 import PageContainer from '@/components/ui/PageContainer';
 import ScrollProgress from '@/components/ui/ScrollProgress';
 
 import ClickSpark from '@/components/ui/ClickSpark';
 import SplashCursorWrapper from './components/SplashCursorWrapper';
-import LogoLoop from '@/components/ui/LogoLoop';
+import LogoLoopWrapper from './components/LogoLoopWrapper';
 
 import Hero from './components/Hero';
 import About from './components/About';
@@ -45,63 +31,9 @@ import Certificates from './components/Certificates';
 import FunFacts from './components/FunFacts';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import Navigation from '@/components/ui/Navigation';
 
-const menuItems: ListItems[] = [
-  {
-    label: 'Home',
-    icon: HomeIcon,
-    href: '/#hero',
-  },
-  {
-    label: 'About Me',
-    icon: UserIcon,
-    href: '/#about',
-  },
-  {
-    label: 'Stats',
-    icon: ChartBarIcon,
-    href: '/#stats',
-  },
-  {
-    label: 'Skills',
-    icon: WrenchScrewdriverIcon,
-    href: '/#main-skills',
-    dropdown: [
-      {
-        label: 'Main Skills',
-        icon: CodeBracketIcon,
-        href: '/#main-skills',
-      },
-      {
-        label: 'Tech Stack',
-        icon: Squares2X2Icon,
-        href: '/#tech-stack',
-      },
-    ],
-  },
-  {
-    label: 'Learning Journey',
-    icon: MapIcon,
-    href: '/#learning-journey',
-  },
-  {
-    label: 'Certificates',
-    icon: AcademicCapIcon,
-    href: '/#certificates',
-  },
-  {
-    label: 'Fun Facts',
-    icon: SparklesIcon,
-    href: '/#fun-facts',
-  },
-  {
-    label: 'Contact Me',
-    icon: EnvelopeIcon,
-    href: '/#contact',
-  },
-];
-
-const techLogos = [
+const techLogos: LogoItem[] = [
   {
     node: <SiReact />,
     title: 'React',
@@ -156,72 +88,56 @@ const techLogos = [
 
 export default function Home() {
   return (
-    <ClickSpark
-      sparkColor="#A855F7"
-      sparkSize={20}
-      sparkRadius={20}
-      sparkCount={10}
-      duration={400}
-    >
-      <SplashCursorWrapper />
+    <Navigation>
+      <ClickSpark
+        sparkColor="#A855F7"
+        sparkSize={20}
+        sparkRadius={20}
+        sparkCount={10}
+        duration={400}
+      >
+        <SplashCursorWrapper />
 
-      <ScrollProgress />
+        <ScrollProgress />
 
-      <Sidebar>
-        <ListItem
-          items={menuItems}
-          className="transition-colors text-gray-300 hover:text-foreground"
-        />
-      </Sidebar>
+        {/* Hero */}
+        <header>
+          <Hero />
+        </header>
 
-      {/* Hero */}
-      <header>
-        <Hero />
-      </header>
+        {/* Main Content */}
+        <main>
+          <PageContainer className="relative z-10 space-y-20 md:space-y-40 ">
+            <About />
+            <Stats />
+            <Quotes />
 
-      {/* Main Content */}
-      <main className="overflow-hiden">
-        <PageContainer className="relative z-10 space-y-20 md:space-y-40 ">
-          <About />
-          <Stats />
-          <Quotes />
+            <div>
+              <p className="text-xs text-center">Tools & technologies I use:</p>
 
-          <div>
-            <p className="text-xs text-center">Tools & technologies I use:</p>
+              <LogoLoopWrapper techLogos={techLogos} />
+            </div>
 
-            <LogoLoop
-              logos={techLogos}
-              speed={100}
-              direction="right"
-              logoHeight={60}
-              gap={50}
-              hoverSpeed={0}
-              scaleOnHover
-              fadeOut
-              fadeOutColor="#121212"
-              ariaLabel="Tech Stack Logos"
-            />
+            <MainSkills />
+            <TechStack />
+          </PageContainer>
+
+          <div className="relative z-10 bg-black overflow-clip">
+            <LearningJourney />
           </div>
 
-          <MainSkills />
-          <TechStack />
-        </PageContainer>
+          <PageContainer className="relative z-10 space-y-20 md:space-y-40">
+            <Certificates />
+            <FunFacts />
+            <Contact />
+          </PageContainer>
+        </main>
 
-        <div className="relative z-10 overflow-clip">
-          <LearningJourney />
-        </div>
-
-        <PageContainer className="relative z-10 space-y-20 md:space-y-40">
-          <Certificates />
-          <FunFacts />
-          <Contact />
-        </PageContainer>
-      </main>
-
-      {/* Footer */}
-      <footer>
-        <Footer />
-      </footer>
-    </ClickSpark>
+        {/* Footer */}
+        <footer>
+          <Footer />
+        </footer>
+      </ClickSpark>
+    </Navigation>
   );
 }

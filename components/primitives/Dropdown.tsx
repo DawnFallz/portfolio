@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ChevronLeftIcon } from '@heroicons/react/24/outline';
+import { HiChevronLeft } from 'react-icons/hi2';
 
 import { cn } from '@/lib/utils';
 
@@ -30,7 +30,7 @@ export default function Dropdown({
         )}
         onClick={toggle}
       >
-        <ChevronLeftIcon className="w-6 h-6" />
+        <HiChevronLeft className="w-6 h-6" />
       </button>
 
       <div

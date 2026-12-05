@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 import { motion, type Variants } from 'motion/react';
 
-import { ArrowDownIcon } from '@heroicons/react/24/outline';
+import { HiArrowDown } from 'react-icons/hi2';
 import { HiArrowTopRightOnSquare } from 'react-icons/hi2';
 
 import SpecularButton from '@/components/ui/SpecularButton';
@@ -417,7 +417,7 @@ export default function Hero() {
           <div className="fixed inset-0 bg-black/70 backdrop-blur-sm" />
 
           {/* Selected CodeCard */}
-          <div className="fixed inset-0 overflow-auto z-10">
+          <div className="fixed inset-0 bg-background overflow-auto z-10">
             <CodeCard
               filename={selectedCode.filename}
               filetype={selectedCode.filetype}
@@ -602,7 +602,7 @@ export default function Hero() {
           variants={buttonVariant}
           animate="animate"
         >
-          <ArrowDownIcon className="w-6 h-6" />
+          <HiArrowDown className="w-6 h-6" />
         </motion.button>
       </Link>
     </div>
