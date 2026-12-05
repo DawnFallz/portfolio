@@ -1,6 +1,6 @@
-import CertificateCarousel from '@/components/ui/CertificateCarousel';
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
+import CertificateCarousel from '@/components/ui/certificate-carousel';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
 
 interface Certificate {
   title: string;

@@ -1,5 +1,5 @@
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
 
 export default function About() {
   return (

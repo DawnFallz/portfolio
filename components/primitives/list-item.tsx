@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { IconType } from 'react-icons';
 
-import Dropdown from '@/components/primitives/Dropdown';
+import Dropdown from '@/components/primitives/dropdown';
 
 import { cn } from '@/lib/utils';
 

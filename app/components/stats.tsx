@@ -1,6 +1,6 @@
-import CountUp from '@/components/ui/CountUp';
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
+import CountUp from '@/components/ui/count-up';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
 
 interface Stat {
   num: number;

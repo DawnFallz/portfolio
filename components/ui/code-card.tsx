@@ -11,7 +11,7 @@ import {
   CodeBlockCopyButton,
   CodeBlockLine,
   CodeBlockTitle,
-} from '@/components/ui/CodeBlock';
+} from '@/components/ui/code-block';
 
 import { FaRegFileCode } from 'react-icons/fa6';
 

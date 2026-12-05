@@ -13,8 +13,8 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 
 import './globals.css';
 
-import DevTools from '@/components/dev/DevTools';
-import AosProvider from '@/providers/AosProvider';
+import DevTools from '@/components/dev/dev-tools';
+import AosProvider from '@/providers/aos-provider';
 
 const siteUrl = process.env.SITE_URL;
 

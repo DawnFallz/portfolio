@@ -35,13 +35,13 @@ import {
   SiVite,
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
-import PythonIcon from '@/components/ui/PythonIcon';
-import MotionIcon from '@/components/ui/MotionIcon';
-import TurbopackIcon from '@/components/ui/TurbopackIcon';
+import PythonIcon from '@/components/ui/python-icon';
+import MotionIcon from '@/components/ui/motion-icon';
+import TurbopackIcon from '@/components/ui/turbopack-icon';
 
-import ShineBorder from '@/components/ui/ShineBorder';
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
+import ShineBorder from '@/components/ui/shine-border';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
 
 interface Tech {
   icon: IconType | React.ComponentType<React.SVGProps<SVGSVGElement>>;

@@ -11,27 +11,27 @@ import {
   SiVercel,
 } from 'react-icons/si';
 
-import { type LogoItem } from '@/components/ui/LogoLoop';
+import { type LogoItem } from '@/components/ui/logo-loop';
 
-import PageContainer from '@/components/ui/PageContainer';
-import ScrollProgress from '@/components/ui/ScrollProgress';
+import PageContainer from '@/components/ui/page-container';
+import ScrollProgress from '@/components/ui/scroll-progress';
 
-import ClickSpark from '@/components/ui/ClickSpark';
-import SplashCursorWrapper from './components/SplashCursorWrapper';
-import LogoLoopWrapper from './components/LogoLoopWrapper';
+import ClickSpark from '@/components/ui/click-spark';
+import SplashCursorWrapper from './components/splash-cursor-wrapper';
+import LogoLoopWrapper from './components/logo-loop-wrapper';
 
-import Hero from './components/Hero';
-import About from './components/About';
-import Quotes from './components/Quotes';
-import MainSkills from './components/MainSkills';
-import TechStack from './components/TechStack';
-import LearningJourney from './components/LearningJourney';
-import Stats from './components/Stats';
-import Certificates from './components/Certificates';
-import FunFacts from './components/FunFacts';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import Navigation from '@/components/ui/Navigation';
+import Hero from './components/hero';
+import About from './components/about';
+import Quotes from './components/quotes';
+import MainSkills from './components/main-skills';
+import TechStack from './components/tech-stack';
+import LearningJourney from './components/learning-journey';
+import Stats from './components/stats';
+import Certificates from './components/certificates';
+import FunFacts from './components/fun-facts';
+import Contact from './components/contact';
+import Footer from './components/footer';
+import Navigation from '@/components/ui/navigation';
 
 const techLogos: LogoItem[] = [
   {

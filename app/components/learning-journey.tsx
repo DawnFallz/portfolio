@@ -5,9 +5,9 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion } from 'motion/react';
 
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
-import Galaxy from '@/components/ui/Galaxy';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
+import Galaxy from '@/components/ui/galaxy';
 
 import { useIsLargeScreen } from '@/hooks/useIsLargeScreen';
 

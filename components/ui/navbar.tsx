@@ -2,8 +2,8 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
-import ThemeToggle from './ThemeToggle';
-import ShareButton from './ShareButton';
+import ThemeToggle from './theme-toggle';
+import ShareButton from './share-button';
 
 import type { IconType } from 'react-icons';
 import { SiDailydotdev, SiDiscord, SiGithub } from 'react-icons/si';

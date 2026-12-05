@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 
-import styles from "./Sidebar.module.css";
+import styles from "./sidebar.module.css";
 
 import { FaGithub } from 'react-icons/fa';
 import { HiXMark } from 'react-icons/hi2';
 
-import Logo from './Logo';
+import Logo from './logo';
 
 export default function Sidebar({
   isOpen,
