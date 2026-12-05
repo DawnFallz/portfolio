@@ -1,7 +1,7 @@
 'use client';
 
 import { useIsLargeScreen } from '@/hooks/useIsLargeScreen';
-import SplashCursor from '@/components/ui/SplashCursor';
+import SplashCursor from '@/components/ui/splash-cursor';
 
 export default function SplashCursorWrapper() {
   const isLargeScreen = useIsLargeScreen();

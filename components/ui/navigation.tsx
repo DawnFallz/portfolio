@@ -2,9 +2,9 @@
 
 import { useState } from 'react';
 
-import Navbar from './Navbar';
-import Sidebar from './Sidebar';
-import ListItem, { type ListItems } from '@/components/primitives/ListItem';
+import Navbar from './navbar';
+import Sidebar from './sidebar';
+import ListItem, { type ListItems } from '@/components/primitives/list-item';
 
 import {
   HiAcademicCap,

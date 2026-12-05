@@ -8,12 +8,12 @@ import { motion, type Variants } from 'motion/react';
 import { HiArrowDown } from 'react-icons/hi2';
 import { HiArrowTopRightOnSquare } from 'react-icons/hi2';
 
-import SpecularButton from '@/components/ui/SpecularButton';
-import Logo from '@/components/ui/Logo';
-import LetterGlitch from '@/components/ui/LetterGlitch';
-import { RippleButton } from '@/components/ui/RippleButton';
-import AuroraLight from '@/components/ui/AuroraLight';
-import CodeCard from '@/components/ui/CodeCard';
+import SpecularButton from '@/components/ui/specular-button';
+import Logo from '@/components/ui/logo';
+import LetterGlitch from '@/components/ui/letter-glitch';
+import { RippleButton } from '@/components/ui/ripple-button';
+import AuroraLight from '@/components/ui/aurora-light';
+import CodeCard from '@/components/ui/code-card';
 
 import { useIsLargeScreen } from '@/hooks/useIsLargeScreen';
 import { useEffect, useState } from 'react';

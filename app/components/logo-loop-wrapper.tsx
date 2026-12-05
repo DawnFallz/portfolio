@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from 'react';
 import { useTheme } from 'next-themes';
 
-import LogoLoop, { type LogoItem } from '@/components/ui/LogoLoop';
+import LogoLoop, { type LogoItem } from '@/components/ui/logo-loop';
 
 export default function LogoLoopWrapper({
   techLogos,

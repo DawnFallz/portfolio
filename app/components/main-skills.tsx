@@ -11,11 +11,11 @@ import {
   Environment,
 } from '@react-three/drei';
 
-import ModelLoader from '@/components/ui/ModelLoader';
+import ModelLoader from '@/components/ui/model-loader';
 
-import ShineBorder from '@/components/ui/ShineBorder';
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
+import ShineBorder from '@/components/ui/shine-border';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
 
 interface MainSkill {
   icon: string;

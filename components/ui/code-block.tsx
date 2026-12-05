@@ -4,7 +4,7 @@ import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "cn"
 
-import { Button } from "@/components/ui/Button"
+import { Button } from "@/components/ui/button"
 import { CheckIcon, CopyIcon } from "lucide-react"
 import * as CodeBlockPrimitive from "@animate-ui/react/primitives/code-block"
 import { CopyButton, CopyButtonIcon } from "@animate-ui/react/primitives/buttons/copy"

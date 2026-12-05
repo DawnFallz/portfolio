@@ -4,9 +4,9 @@ import { useState, useRef } from 'react';
 import { Forminit } from 'forminit';
 import { Turnstile, type TurnstileInstance } from '@marsidev/react-turnstile';
 
-import ShineBorder from '@/components/ui/ShineBorder';
-import ShinyText from '@/components/ui/ShinyText';
-import Title from '@/components/ui/Title';
+import ShineBorder from '@/components/ui/shine-border';
+import ShinyText from '@/components/ui/shiny-text';
+import Title from '@/components/ui/title';
 import {
   HiCheckCircle,
   HiExclamationCircle,
