@@ -84,7 +84,7 @@ export async function loadHighlighter(language: string) {
             light: 'github-light',
             dark: 'github-dark',
           },
-          defaultColor: 'dark',
+          defaultColor: 'light',
           grammarState: state,
         }).tokens;
 
