@@ -181,9 +181,7 @@ export function CertificateCarousel({
     touchStartX.current = null;
   };
 
-  if (!hasItems) {
-    return null;
-  }
+  if (!hasItems) return null;
 
   const activeCertificate = certificates[activeIndex];
 
@@ -221,7 +219,7 @@ export function CertificateCarousel({
               `}
             >
               {/* Certificate */}
-              <div className="absolute inset-0 bg-neutral-950">
+              <div className="absolute inset-0 bg-neutral-950 rounded-xl">
                 <Image
                   src={certificate.image}
                   alt="{certificate.title}"
@@ -232,12 +230,6 @@ export function CertificateCarousel({
                 />
               </div>
 
-              {/* Dark overlay */}
-              <div
-                className="absolute inset-0 bg-black/20"
-                aria-hidden="true"
-              />
-
               {/* Bottom shadow / gradient */}
               <div
                 className="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-violet-900 via-fuchsia-900 to-transparent rounded-lg"
@@ -246,7 +238,7 @@ export function CertificateCarousel({
 
               {/* Title */}
               <div className="absolute inset-x-0 bottom-0 pb-12 text-center">
-                <p className="text-lg font-semibold drop-shadow-lg sm:text-2xl md:text-3xl">
+                <p className="text-lg font-semibold drop-shadow-lg text-white sm:text-2xl md:text-3xl">
                   {certificate.title}
                 </p>
               </div>

@@ -8,9 +8,9 @@ import ShineBorder from '@/components/ui/ShineBorder';
 import ShinyText from '@/components/ui/ShinyText';
 import Title from '@/components/ui/Title';
 import {
-  CheckCircleIcon,
-  ExclamationCircleIcon,
-} from '@heroicons/react/24/outline';
+  HiCheckCircle,
+  HiExclamationCircle,
+} from 'react-icons/hi2';
 
 const forminit = new Forminit();
 const FORM_ID = process.env.NEXT_PUBLIC_FORMINIT_FORM_ID as string;
@@ -84,7 +84,7 @@ export default function Contact() {
         className="rounded-xl flex flex-col p-4"
       >
         <form
-          className="flex flex-col placse-items-center space-y-8"
+          className="flex flex-col space-y-8"
           onSubmit={handleSubmit}
         >
           <label className="label flex flex-col items-start gap-2">
@@ -93,7 +93,7 @@ export default function Contact() {
               type="text"
               name="fi-sender-firstName"
               placeholder="First name"
-              className="input input-bordered w-full"
+              className="input input-bordered w-full bg-secondary"
               required
             />
           </label>
@@ -104,7 +104,7 @@ export default function Contact() {
               type="text"
               name="fi-sender-lastName"
               placeholder="Last name"
-              className="input input-bordered w-full"
+              className="input input-bordered w-full bg-secondary"
               required
             />
           </label>
@@ -115,7 +115,7 @@ export default function Contact() {
               type="email"
               name="fi-sender-email"
               placeholder="Email"
-              className="input input-bordered w-full"
+              className="input input-bordered w-full bg-secondary"
               required
             />
           </label>
@@ -128,7 +128,7 @@ export default function Contact() {
               rows={10}
               maxLength={1500}
               minLength={100}
-              className="textarea textarea-bordered w-full"
+              className="textarea textarea-bordered w-full bg-secondary"
               required
             ></textarea>
           </label>
@@ -155,14 +155,14 @@ export default function Contact() {
 
           {status === 'success' && (
             <p className="text-white text-center p-4 bg-success border border-gradient rounded-lg">
-              <CheckCircleIcon className="inline-block mr-2 size-6" />
+              <HiCheckCircle className="inline-block mr-2 size-6" />
               Message sent successfully!
             </p>
           )}
 
           {status === 'error' && (
             <p className="text-white text-center p-4 bg-error border border-gradient rounded-lg">
-              <ExclamationCircleIcon className="inline-block mr-2 size-6" />
+              <HiExclamationCircle className="inline-block mr-2 size-6" />
               Something went wrong. Please try again.
             </p>
           )}

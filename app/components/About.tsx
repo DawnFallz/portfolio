@@ -3,10 +3,10 @@ import Title from '@/components/ui/Title';
 
 export default function About() {
   return (
-    <div className="prose mx-auto" id="about">
+    <div className="prose mx-auto text-secondary-foreground" id="about">
       <h1 className="text-center text-balance font-black hover-scale">
         <ShinyText
-          text="&quot; Who Is This? &quot;"
+          text='" Who Is This? "'
           className="font-mont"
           speed={3}
           delay={0}
@@ -30,11 +30,12 @@ export default function About() {
         </p>
 
         <p data-aos="fade-up">
-          <strong>Why did I start coding?</strong> I was just a regular person
-          browsing the web when one question suddenly popped up in my mind:
+          <strong className="text-foreground">Why did I start coding?</strong> I
+          was just a regular person browsing the web when one question suddenly
+          popped up in my mind:
         </p>
 
-        <blockquote data-aos="fade-up">
+        <blockquote className="text-foreground" data-aos="fade-up">
           &quot;How are these websites made? How do they work? What really are
           they?&quot;
         </blockquote>
@@ -48,10 +49,11 @@ export default function About() {
         </p>
 
         <p data-aos="fade-up">
-          <strong>What do I enjoy building?</strong> I enjoy creating full-stack
-          web applications where I can work on both the frontend and backend. I
-          like designing user interfaces, building APIs, working with databases
-          and turning ideas into real, functional websites.
+          <strong className="text-foreground">What do I enjoy building?</strong>{' '}
+          I enjoy creating full-stack web applications where I can work on both
+          the frontend and backend. I like designing user interfaces, building
+          APIs, working with databases and turning ideas into real, functional
+          websites.
         </p>
       </div>
     </div>

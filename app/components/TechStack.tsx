@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'motion/react';
+import{ motion } from 'motion/react';
 
 import type { IconType } from 'react-icons';
 import {
@@ -267,7 +267,7 @@ const techStack: TechGroup[] = [
         ],
       },
       {
-        name: "Build Tools",
+        name: 'Build Tools',
         technologies: [
           {
             icon: SiWebpack,
@@ -367,7 +367,8 @@ export default function TechStack() {
                           className="
                             flex flex-col space-y-3 justify-center items-center 
                             aspect-square max-w-xs max-h-xs m-2 mx-3 
-                            bg-background shadow-lg shadow-zinc-700 
+                            bg-zinc-300 dark:bg-secondary 
+                            shadow-lg shadow-zinc-700 
                             hover:shadow-(color:--tech-color) 
                             border hover:border-(--tech-color) 
                             hover:*:text-(--tech-color) 
