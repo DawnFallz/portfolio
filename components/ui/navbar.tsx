@@ -44,13 +44,13 @@ export default function Navbar({
 
   return (
     <div className="fixed top-3 inset-x-0 flex flex-col items-center justify-center z-50">
-      <nav className="flex flex-row items-center justify-center min-h-12 md:min-h-14 lg:min-h-22 px-2 bg-background shadow-xl shadow-shadow rounded-full">
+      <nav className="flex flex-row items-center justify-center min-h-12 px-2 bg-background shadow-xl shadow-shadow rounded-full">
         <button role="button" onClick={onSidebarToggle}>
           <HiBars2 className={cn(iconStyle)} />
         </button>
 
         <ShareButton
-          title="DawnFallz Portfolio Share"
+          title="Share DawnFallz Portfolio"
           url="/"
           className={cn(iconStyle)}
         />
